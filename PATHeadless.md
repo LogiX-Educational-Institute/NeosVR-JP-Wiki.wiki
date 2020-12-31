@@ -3,7 +3,6 @@
   - [Config.json](#configjson)
   - [起動中の操作](#起動中の操作)
   - [設定値一覧](#設定値一覧)
-
 # ヘッドレスクライアント
 ヘッドレスクライアントはNeos VRのセッションをホストする専用のプログラム。  
 NeosVR本体とは別にヘッドレスクライアントでセッションを建てることで、自分がログアウトしてもセッションを継続できるようにしたり、常設セッションとして使用したりできる。  
@@ -119,34 +118,34 @@ HeadlessClient/Config/DefaultConfig.jsonをコピーしてConfig.jsonにリネ�
 
 <details>
 <summary>ワールドテンプレート</summary>
-- SpaceWorld
-- Basic Empty
-- GridSpace
-- Microworld
-- Testing Scaling
-- ScratchSpace
-- ScratchSpace (mobile)
-- Instancing Test
-- Physical Locomotion Test
-- UIX Test
+<br> SpaceWorld
+<br> Basic Empty
+<br> GridSpace
+<br> Microworld
+<br> Testing Scaling
+<br> ScratchSpace
+<br> ScratchSpace (mobile)
+<br> Instancing Test
+<br> Physical Locomotion Test
+<br> UIX Test
 </details>
 
 <details>
 <summary>権限</summary>
-- Admin
-- Builder
-- Moderator
-- Guest
-- Spectator
+<br> Admin
+<br> Builder
+<br> Moderator
+<br> Guest
+<br> Spectator
 </details>
 
 <details>
 <summary>アクセスレベル（ワールドに入れる人）</summary>
-- Anyone
-- RegisteredUsers
-- FriendsOfFriends
-- Friends
-- LAN
-- Private
+<br> Anyone
+<br> RegisteredUsers
+<br> FriendsOfFriends
+<br> Friends
+<br> LAN
+<br> Private
 </details>
 
