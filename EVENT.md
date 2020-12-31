@@ -8,7 +8,7 @@
 
 - [初心者案内デー](https://twitter.com/search?q=NeosVR%E5%88%9D%E5%BF%83%E8%80%85%E6%A1%88%E5%86%85%E3%83%87%E3%83%BC&src=typed_query&f=live)
 毎週火曜 22:00~
-前日の月曜の夜[[Orangeさんのtwitter>https://twitter.com/mikan3134?s=20]]から案内のツイートがあるので、そこにあるリンクのgoogleフォームから参加登録を行う。
+前日の月曜の夜[Orangeさんのtwitter](https://twitter.com/mikan3134?s=20)から案内のツイートがあるので、そこにあるリンクのgoogleフォームから参加登録を行う。
 
 # 不定期イベント
 - ちょっぱやワールド
