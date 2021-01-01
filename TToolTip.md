@@ -21,7 +21,7 @@ Essential ToolsのBrushes内には空中に文字や絵を描ける色々なBrus
 |[[DevToolTip]]|すべての基本となるTip、インスペクターを表示する|
 |[[LogixTip]]|ノードでプログラミングを行う|
 |[[MaterialTip]]|マテリアルを取得、設定する|
-|BrushTip>[[Brushes]]|空中にメッシュを描ける(ペン)|
+|BrushTip>[[TBrushes]]|空中にメッシュを描ける(ペン)|
 |[[CharacterColliderSetterTip]]|コライダーを設定する|
 |[[ColorTip]]|カラーピッカー、色を設定する|
 |[[ComponentCloneTip]]|コンポーネントをコピーする|
