@@ -38,15 +38,7 @@ Melnus#2688まで連絡してください。
 <br>
 <br>
 <details><summary>管理人 Melnus</summary>
-<br>Introduction
-<br>Basement
-<br>Economy
-<br>LogiX
-<br>NodeList
-<br>Avatar
-<br>Worlds
-<br>Socials
-<br>Tooltip
+<br>いろいろ
 </details>
   
 <br>
