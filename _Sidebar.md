@@ -27,6 +27,7 @@
 |便利アイテム /  [[Items]]|
 |用語集 /  [[Glossary]]|
 |ハードウェア対応状況 /  [[Hardware]]|
+|コラム /  [[Column]]|
 |**経済・通貨** /  |
 |NeosCredits(NCR) /  [[CNCR]]|
 |KompletelyFakeCredits /  [[CKFC]]|
