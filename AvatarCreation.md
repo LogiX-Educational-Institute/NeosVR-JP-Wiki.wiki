@@ -91,7 +91,7 @@ NeosVR内でアバターを簡単に用意できるワールドがあります�
   
 # 基本のアバターセットアップ
 こちらのアバターをセットアップするとします。  
-[【CC0】オリジナルアバター「シャペル」【VRChat想定】](https://lowteq.booth.pm/items/1349366)  
+[【PC/Quest対応】VR用3dモデル「2A-7-4 / VRCXset　シヴィー/ヨツル/フォーシー/クールク」](https://hiroiheya.booth.pm/items/2019040)  
   
 ## モデルのインポート
 .fbxか.blendファイルを読み込めます。  
