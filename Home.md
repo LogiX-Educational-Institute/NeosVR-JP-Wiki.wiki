@@ -1,4 +1,4 @@
-Welcome to the NeosVR-JP-Wiki wiki!
+現在は https://neosvrjp.memo.wiki/ での活動を行っておりこちらはバックアップのみです。
 
 
 ## [イベントカレンダーリンク](https://calendar.google.com/calendar/embed?src=tutino.co_b1k8c89e8c248ssn978uupr1p4%40group.calendar.google.com&ctz=Asia%2FTokyo) 
