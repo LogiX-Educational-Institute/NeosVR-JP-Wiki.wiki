@@ -46,9 +46,12 @@
 ## Editor
 |名前|説明||
 |:---|:---|:---|
-|Asset Optimization Wizard|||
-|User Inspector|||
-|World Light Sources Wizard|||
+|アセット最適化ウィザード/[[AssetOptWizard]]|ワールドの軽量化に利用できる||
+|キューブマップクリエイター/[[CubemapCreator]]|6つの画像からキューブマップを作る||
+|ワールド光源ウィザード/[[LightSourcesWizard]]|ワールド内の光源を一括で設定する||
+|LogiX転送ウィザード/[[LogixTransferWizard]]|表情設定を別のアバターに転送できる||
+|リフレクションプローブウィザード/[[ReflectionProbesWizard]]|ワールド内のリフレクションプローブを一括で設定する||
+|ユーザーインスペクター/[[UserInspector]]|セッション内にいるユーザーの情報を表示する||
 ## Light
 |名前|説明||
 |:---|:---|:---|
