@@ -13,6 +13,7 @@
   - [ローカルデータベースが破損した場合](#ローカルデータベースが破損した場合)
   - [キャッシュファイルの場所](#キャッシュファイルの場所)
   - [ログファイルの場所](#ログファイルの場所)
+- [バージョンについて](#バージョンについて)
 
 # NeosVRとは
 NeosVRはとても自由度の高いメタバース（仮想世界）です！
@@ -185,4 +186,10 @@ C:\Users\ [UserName]\AppData\Local\Temp\Solirax\NeosVR
 ## ログファイルの場所
 Program Files (x86)\Steam\steamapps\common\NeosVR\Logs  
 (NeosVR JP discord 豆知識・テク 2020/3/18 orangeさん記事)  
+
+# バージョンについて
+NeosVRに入っても誰にも会えない場合、自分のNeosVRのバージョンが最新かどうか確認しましょう。
+バージョンが異なると、NeosVRで合うことはできません。
+[[ダッシュメニュー]]のホームの右下に現在起動中のNeosVRのバージョンが確認できます。
+最新のNeosVRのバージョンは[NeosVR公式Discord](https://discord.gg/NeosVR)の#neos-updatesチャンネルから確認することができます。
 
