@@ -1,0 +1,1 @@
+Rulerはつまり定規のこと、インベントリの Essential Tools にあります。BrushTipをこれに沿わせるように動かすと直線が引ける
