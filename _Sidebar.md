@@ -32,6 +32,10 @@
 |NeosCredits(NCR) /  [[CNCR]]|
 |KompletelyFakeCredits /  [[CKFC]]|
 |Patreon /  [[Patreon]]|
+|**特典**|
+|ヘッドレスクライアント/[[PATHeadless]]|
+|アンドロイドビルド/[[PATAndroidBuild]]|
+|Unity SDK/[[PATUnitySDK]]|
 |**Tooltip**|
 |ToolTip /  [[TToolTip]]|
 |Brushes /  [[TBrushes]]|
