@@ -16,7 +16,9 @@ HeadlessClient/Config/DefaultConfig.jsonをコピーしてConfig.jsonにリネ�
 以下を参考にCongih.jsonを編集し、HeadlessClient/Neos.exeを起動する。  
   
 ## Config.json
-（）内は初期値
+（）内は初期値  
+Intervalの単位は秒数(情報元[1](https://discord.com/channels/402159838827905024/619845139770376192/773546060077334589),[2](https://discord.com/channels/673668075718967296/676225246717542423/798368145227644959))  
+  
 ``` {
   "tickRate": 1秒間に何回同期するか（60.0）,
   "maxConcurrentAssetTransfers": 同時セッションアセット転送の最大数。接続状況がいい場合は数を増やすとアセットの転送が早くなる。大きすぎるとネットワークが不安定になる場合がある（4）,
@@ -36,7 +38,7 @@ HeadlessClient/Config/DefaultConfig.jsonをコピーしてConfig.jsonにリネ�
       "mobileFriendly": false,
       "loadWorldURL": neosrec://から始まるワールドレコードURLを指定する（null）,
       "saveAsOwner": null,
-      "loadWorldPresetName": プリセットワールドを開く場合、プリセット名を指定する。（"SpaceWorld"）,
+      "loadWorldPresetName": プリセットワールドを開く場合、テンプレート名を指定する。（"SpaceWorld"）,
       "forcePort": null,
       "keepOriginalRoles": false,
       "defaultUserRoles": null,
